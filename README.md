@@ -1,7 +1,7 @@
 # Axel VandenHeuvel
 
 I build AI tools and more.
-I graduated from CU Boulder in 2026 with a BS in computer science, and I'm looking for software engineering and AI roles.
+I graduated from CU Boulder in 2026 with a BS in computer science, and I'm looking for software engineering and AI adjacent roles.
 
 ### Projects
 
