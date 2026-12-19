@@ -3,7 +3,7 @@
 Agentic AI Engineer.
 I graduated from CU Boulder in 2026 with a BS in computer science, and I'm looking for software engineering and AI adjacent roles.
 
-### Projects
+### Some Projects
 
 - **[Alter](https://github.com/AxelVandenHeuvel/alter)** - Chrome extension that changes any website from a plain-English description. TypeScript, React, Claude API.
 - **[speakEZ](https://github.com/AxelVandenHeuvel/speak-ez)** - macOS dictation that transcribes and cleans up speech entirely on your Mac. Swift.
